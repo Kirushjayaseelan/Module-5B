@@ -15,7 +15,6 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 ```python
 import numpy as np
 
-# Get dimensions of the 2D array from the user
 rows = int(input("Enter the number of rows: "))
 cols = int(input("Enter the number of columns: "))
 
@@ -27,13 +26,10 @@ for i in range(rows):
         raise ValueError(f"Expected {cols} elements, got {len(row_values)}.")
     elements.append(row_values)
 
-# Create the 2D NumPy array
 arr = np.array(elements)
 
-# Sort each column (axis=0) in ascending order and store in a new array
 sorted_arr = np.sort(arr, axis=0)
 
-# Display the original and sorted arrays
 print("\nOriginal 2D Array:")
 print(arr)
 
